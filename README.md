@@ -1,5 +1,7 @@
 # Archit Gupta 👋
 
+✉️ **Email:** [architguptame@outlook.com](mailto:architguptame@outlook.com) | 💼 **LinkedIn:** [Archit Gupta](http://linkedin.com/in/archit-gupta-102785a8)
+
 **Staff Research Engineer @ Meta | Generative AI & Large Language Models**
 
 I am passionate about applying large-scale language models to solve real-world problems. With over a decade of experience in Applied Machine Learning, my work focuses on the intersection of cutting-edge research and scalable production systems. Currently, I am part of the Generative AI group at Meta, working on training next-generation **Llama** models.
